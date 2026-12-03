@@ -6,7 +6,7 @@
 		"author": "zebicninoslav",
 		"categories": [ "Blocks" ]
 	},
-	"landingPage": "/",
+	"landingPage": "/studio-blocks-demo/",
 	"preferredVersions": { "php": "8.3", "wp": "latest" },
 	"steps": [
 		{ "step": "login", "username": "admin", "password": "password" },

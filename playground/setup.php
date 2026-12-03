@@ -62,6 +62,7 @@ HTML;
 $studio_blocks_page = wp_insert_post(
 	array(
 		'post_title'   => 'Studio Blocks demo',
+		'post_name'    => 'studio-blocks-demo',
 		'post_type'    => 'page',
 		'post_status'  => 'publish',
 		'post_content' => $studio_blocks_demo,
@@ -69,8 +70,10 @@ $studio_blocks_page = wp_insert_post(
 );
 
 if ( $studio_blocks_page && ! is_wp_error( $studio_blocks_page ) ) {
-	update_option( 'show_on_front', 'page' );
-	update_option( 'page_on_front', $studio_blocks_page );
 	update_post_meta( $studio_blocks_page, '_wp_page_template', 'page-no-title' );
 }
 update_option( 'blogname', 'Studio Blocks' );
+
+// Pretty permalinks so the demo opens at /studio-blocks-demo/.
+update_option( 'permalink_structure', '/%postname%/' );
+flush_rewrite_rules();
