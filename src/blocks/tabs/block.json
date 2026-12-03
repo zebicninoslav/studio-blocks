@@ -1,0 +1,26 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "studio-blocks/tabs",
+	"title": "Tabs",
+	"category": "studio-blocks",
+	"description": "Accessible tabs with keyboard navigation, server-rendered and powered by the Interactivity API.",
+	"keywords": [ "tabs", "toggle", "panels" ],
+	"textdomain": "studio-blocks",
+	"attributes": {
+		"variant": { "type": "string", "default": "underline", "enum": [ "underline", "pills" ] }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"color": { "text": true, "background": true },
+		"spacing": { "margin": true, "padding": true },
+		"typography": { "fontSize": true },
+		"interactivity": true
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./editor.css",
+	"style": "file:./style.css",
+	"viewScriptModule": "file:./view.js",
+	"render": "file:./render.php"
+}

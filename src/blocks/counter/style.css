@@ -1,0 +1,29 @@
+.sb-counter {
+	display: grid;
+	grid-template-columns: repeat(var(--sb-cols, 4), minmax(0, 1fr));
+	gap: 2rem;
+}
+@media (max-width: 782px) {
+	.sb-counter { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.sb-counter__item {
+	display: flex;
+	flex-direction: column;
+	gap: 0.4rem;
+	padding-top: 1.25rem;
+	border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+}
+
+.sb-counter__number {
+	font-size: clamp(2.25rem, 1.5rem + 2.5vw, 3.5rem);
+	font-weight: 600;
+	line-height: 1;
+	letter-spacing: -0.03em;
+	font-variant-numeric: tabular-nums;
+}
+
+.sb-counter__label {
+	opacity: 0.7;
+	font-size: 0.95em;
+}

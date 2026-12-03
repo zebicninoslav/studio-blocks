@@ -1,0 +1,37 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "studio-blocks/faq",
+	"title": "FAQ",
+	"category": "studio-blocks",
+	"description": "An accessible accordion of questions and answers, with optional FAQPage schema for Google.",
+	"keywords": [ "faq", "accordion", "questions", "schema" ],
+	"textdomain": "studio-blocks",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": [
+				{ "question": "How long does a project take?", "answer": "Most sites launch in three to six weeks, depending on scope and content." },
+				{ "question": "Can I edit the site myself?", "answer": "Yes. Everything is built with blocks, so you can change text, images and layouts in the editor." },
+				{ "question": "Do you offer support after launch?", "answer": "Every project includes 30 days of support, with optional monthly care plans after that." }
+			]
+		},
+		"allowMultiple": { "type": "boolean", "default": false },
+		"firstOpen": { "type": "boolean", "default": true },
+		"schema": { "type": "boolean", "default": true },
+		"headingLevel": { "type": "number", "default": 3 }
+	},
+	"supports": {
+		"align": [ "wide" ],
+		"anchor": true,
+		"color": { "text": true, "background": true },
+		"spacing": { "margin": true, "padding": true },
+		"typography": { "fontSize": true },
+		"interactivity": true
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./editor.css",
+	"style": "file:./style.css",
+	"viewScriptModule": "file:./view.js",
+	"render": "file:./render.php"
+}

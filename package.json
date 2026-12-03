@@ -1,0 +1,17 @@
+{
+	"name": "studio-blocks",
+	"version": "1.0.0",
+	"description": "Interactive Gutenberg blocks (Tabs, FAQ, Pricing, Counter) built with React and the WordPress Interactivity API.",
+	"author": "Ninoslav Zebic",
+	"license": "GPL-2.0-or-later",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build": "node scripts/build.mjs",
+		"start": "node scripts/build.mjs --watch",
+		"plugin-zip": "node scripts/build.mjs && cd .. && zip -r studio-blocks.zip studio-blocks -x 'studio-blocks/node_modules/*' 'studio-blocks/src/*' 'studio-blocks/scripts/*' 'studio-blocks/.git*'"
+	},
+	"devDependencies": {
+		"esbuild": "^0.24.0"
+	}
+}

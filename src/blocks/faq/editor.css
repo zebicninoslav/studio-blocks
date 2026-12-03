@@ -1,0 +1,6 @@
+.sb-faq__item { position: relative; padding-right: 7rem; }
+.sb-faq__question--edit { padding: 1rem 0 0.4rem; font-size: 1.125em; font-weight: 500; margin: 0; }
+.sb-faq__answer--edit { padding-bottom: 1rem; opacity: 0.8; }
+.sb-faq__tools { position: absolute; top: 0.9rem; right: 0; display: flex; gap: 2px; opacity: 0.4; }
+.sb-faq__item:hover .sb-faq__tools { opacity: 1; }
+.sb-faq__add { margin-top: 1rem; }

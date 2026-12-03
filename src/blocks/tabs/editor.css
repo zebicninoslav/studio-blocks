@@ -1,0 +1,34 @@
+.sb-tabs__panels > .sb-tabs__panel { display: none; }
+.sb-tabs__panels[data-active="0"] > .sb-tabs__panel:nth-child(1),
+.sb-tabs__panels[data-active="1"] > .sb-tabs__panel:nth-child(2),
+.sb-tabs__panels[data-active="2"] > .sb-tabs__panel:nth-child(3),
+.sb-tabs__panels[data-active="3"] > .sb-tabs__panel:nth-child(4),
+.sb-tabs__panels[data-active="4"] > .sb-tabs__panel:nth-child(5),
+.sb-tabs__panels[data-active="5"] > .sb-tabs__panel:nth-child(6),
+.sb-tabs__panels[data-active="6"] > .sb-tabs__panel:nth-child(7),
+.sb-tabs__panels[data-active="7"] > .sb-tabs__panel:nth-child(8),
+.sb-tabs__panels[data-active="8"] > .sb-tabs__panel:nth-child(9),
+.sb-tabs__panels[data-active="9"] > .sb-tabs__panel:nth-child(10) { display: block; }
+
+.sb-tabs__tab { position: relative; }
+.sb-tabs__title-input {
+	border: 0;
+	background: transparent;
+	font: inherit;
+	color: inherit;
+	padding: 0;
+	outline: none;
+}
+.sb-tabs__add {
+	border: 1px dashed currentColor;
+	background: none;
+	border-radius: 6px;
+	width: 2rem;
+	height: 2rem;
+	align-self: center;
+	margin-left: 0.5rem;
+	opacity: 0.5;
+	cursor: pointer;
+	color: inherit;
+}
+.sb-tabs__add:hover { opacity: 1; }

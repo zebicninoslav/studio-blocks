@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "studio-blocks/pricing",
+	"title": "Pricing table",
+	"category": "studio-blocks",
+	"description": "Pricing plans with a monthly / yearly toggle that updates prices instantly.",
+	"keywords": [ "pricing", "plans", "table", "subscription" ],
+	"textdomain": "studio-blocks",
+	"attributes": {
+		"currency": { "type": "string", "default": "€" },
+		"monthlyLabel": { "type": "string", "default": "Monthly" },
+		"yearlyLabel": { "type": "string", "default": "Yearly" },
+		"yearlyNote": { "type": "string", "default": "2 months free" },
+		"perMonth": { "type": "string", "default": "/ month" },
+		"perYear": { "type": "string", "default": "/ year" },
+		"startYearly": { "type": "boolean", "default": false },
+		"plans": {
+			"type": "array",
+			"default": [
+				{ "name": "Starter", "description": "For a simple, fast site.", "monthly": 29, "yearly": 290, "features": "Up to 5 pages\nBlock theme setup\nBasic SEO", "cta": "Get started", "url": "#", "featured": false, "badge": "" },
+				{ "name": "Business", "description": "For growing brands and stores.", "monthly": 79, "yearly": 790, "features": "Up to 20 pages\nWooCommerce store\nSpeed optimisation\nPriority support", "cta": "Choose Business", "url": "#", "featured": true, "badge": "Most popular" },
+				{ "name": "Studio", "description": "Custom work, no limits.", "monthly": 149, "yearly": 1490, "features": "Unlimited pages\nCustom blocks & plugins\nMonthly care plan\nDedicated support", "cta": "Talk to us", "url": "#", "featured": false, "badge": "" }
+			]
+		}
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"color": { "text": true, "background": true },
+		"spacing": { "margin": true, "padding": true },
+		"interactivity": true
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./editor.css",
+	"style": "file:./style.css",
+	"viewScriptModule": "file:./view.js",
+	"render": "file:./render.php"
+}

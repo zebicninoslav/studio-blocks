@@ -1,0 +1,1 @@
+import{store as o,getContext as t}from"@wordpress/interactivity";var{state:i}=o("studio-blocks/faq",{state:{get isOpen(){let e=t();return e.open.includes(e.index)},get isClosed(){return!i.isOpen}},actions:{toggle(){let e=t();e.open.includes(e.index)?e.open=e.open.filter(n=>n!==e.index):e.open=e.multiple?[...e.open,e.index]:[e.index]}}});
